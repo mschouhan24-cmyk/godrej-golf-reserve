@@ -57,7 +57,47 @@
 .heroActions .btn{min-height:52px;display:inline-flex;align-items:center;justify-content:center}
 .sticky{box-shadow:0 -8px 28px #07150f22}
 @media(max-width:800px){.heroActions{display:grid;grid-template-columns:1fr}.heroActions .btn{width:100%}.formCard{padding:22px}.sticky{padding:9px 14px}}
-.hero{align-items:center;padding:46px 0 56px}.heroGrid{display:grid;grid-template-columns:1.05fr .75fr;gap:56px;align-items:center;width:100%}.heroInner{max-width:100%;padding:48px 0}.heroPriceLabel{margin-top:24px;color:#e1c98f;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.heroPrice{font-size:clamp(48px,6vw,76px);line-height:1;font-weight:800;letter-spacing:-.04em;color:#fff;margin:7px 0 18px}.heroPrice span{font-size:.55em;vertical-align:top;color:#e1c98f}.heroRera{display:inline-flex;flex-direction:column;gap:5px;padding:12px 16px;border:1px solid #d4bd8270;background:#07150fbb;color:#e7d5a6;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.heroRera strong{font-size:13px;letter-spacing:.04em;color:#fff}.heroGrid .formCard{width:100%;max-width:460px;justify-self:end;color:#17241c}.heroGrid .formCard h3{font-size:25px}.heroGrid .formCard>p{font-size:12px}.heroGrid .field input,.heroGrid .field select{min-height:46px}.heroGrid .consent{font-size:10px}.heroGrid .formCard .btn{width:100%;justify-content:center}@media(max-width:800px){.hero{padding:24px 0 42px;min-height:auto}.heroGrid{grid-template-columns:1fr;gap:22px}.heroInner{padding:38px 0 10px}.heroPrice{font-size:54px}.heroGrid .formCard{max-width:none;justify-self:stretch;padding:22px}.heroRera strong{font-size:12px}}</style></head><body>
+.hero{align-items:center;padding:46px 0 56px}.heroGrid{display:grid;grid-template-columns:1.05fr .75fr;gap:56px;align-items:center;width:100%}.heroInner{max-width:100%;padding:48px 0}.heroPriceLabel{margin-top:24px;color:#e1c98f;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.heroPrice{font-size:clamp(48px,6vw,76px);line-height:1;font-weight:800;letter-spacing:-.04em;color:#fff;margin:7px 0 18px}.heroPrice span{font-size:.55em;vertical-align:top;color:#e1c98f}.heroRera{display:inline-flex;flex-direction:column;gap:5px;padding:12px 16px;border:1px solid #d4bd8270;background:#07150fbb;color:#e7d5a6;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.heroRera strong{font-size:13px;letter-spacing:.04em;color:#fff}.heroGrid .formCard{width:100%;max-width:460px;justify-self:end;color:#17241c}.heroGrid .formCard h3{font-size:25px}.heroGrid .formCard>p{font-size:12px}.heroGrid .field input,.heroGrid .field select{min-height:46px}.heroGrid .consent{font-size:10px}.heroGrid .formCard .btn{width:100%;justify-content:center}@media(max-width:800px){.hero{padding:24px 0 42px;min-height:auto}.heroGrid{grid-template-columns:1fr;gap:22px}.heroInner{padding:38px 0 10px}.heroPrice{font-size:54px}.heroGrid .formCard{max-width:none;justify-self:stretch;padding:22px}.heroRera strong{font-size:12px}}
+/* Final hero layout correction: prevent desktop overflow and clipped content */
+.hero{width:100%;min-height:760px;padding:64px 0 58px;display:flex;align-items:center;overflow:hidden}
+.hero .wrap.heroGrid{width:min(1320px,calc(100% - 80px));max-width:1320px;margin-left:auto;margin-right:auto;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(380px,.78fr);gap:clamp(32px,4vw,68px);align-items:center}
+.heroGrid>*{min-width:0}
+.heroInner{width:100%;max-width:100%;padding:28px 0 24px;overflow-wrap:anywhere}
+.heroInner .eyebrow{margin-bottom:18px}
+.heroInner h1{font-size:clamp(48px,5.2vw,78px);line-height:1.04;max-width:100%;margin:0 0 20px;overflow-wrap:normal}
+.heroPriceLabel{margin-top:22px}
+.heroPrice{font-size:clamp(52px,5.4vw,78px);white-space:nowrap}
+.heroRera{max-width:100%;overflow-wrap:anywhere}
+.heroRera strong{overflow-wrap:anywhere}
+.heroInner>p:not(.heroNote){font-size:16px;line-height:1.65;max-width:560px;margin:20px 0}
+.heroActions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.heroNote{max-width:580px;line-height:1.5;margin-top:18px}
+.heroGrid .formCard{width:100%;max-width:470px;min-width:0;justify-self:end;padding:30px 30px 26px;box-shadow:0 22px 70px #07150f30}
+.heroGrid .formCard h3{font-size:27px;line-height:1.15}
+.heroGrid .formCard>p{line-height:1.55;margin:8px 0 18px}
+.heroGrid .fields{grid-template-columns:minmax(0,1fr)}
+.heroGrid .field.full{grid-column:auto}
+.heroGrid .field input,.heroGrid .field select{width:100%;min-width:0}
+.heroGrid .consent{align-items:flex-start;line-height:1.45}
+.heroGrid .consent input{flex:0 0 auto;margin-top:2px}
+.heroGrid .privacyNote{color:#657168!important;font-size:10px!important;line-height:1.55!important;margin-top:12px}
+@media(max-width:1100px){
+ .hero{min-height:auto;padding:46px 0}
+ .hero .wrap.heroGrid{width:min(900px,calc(100% - 48px));grid-template-columns:minmax(0,1fr) minmax(340px,.88fr);gap:28px}
+ .heroInner h1{font-size:clamp(44px,5.4vw,62px)}
+ .heroGrid .formCard{padding:24px}
+}
+@media(max-width:800px){
+ .hero{min-height:auto;padding:28px 0 40px;background-size:auto 440px;background-position:center top;background-repeat:no-repeat}
+ .hero .wrap.heroGrid{width:min(620px,calc(100% - 32px));grid-template-columns:minmax(0,1fr);gap:22px}
+ .heroInner{padding:36px 0 8px}
+ .heroInner h1{font-size:clamp(42px,10vw,58px)}
+ .heroPrice{font-size:clamp(48px,12vw,60px)}
+ .heroGrid .formCard{max-width:none;justify-self:stretch;padding:22px}
+ .heroActions{display:grid;grid-template-columns:1fr}
+ .heroActions .btn{width:100%}
+}
+</style></head><body>
 <div class="top"><div class="wrap">GREATER NOIDA · DMIC INTEGRATED INDUSTRIAL TOWNSHIP</div></div>
 <header class="nav"><div class="wrap navin"><a class="logo" href="#top" aria-label="Godrej Golf Reserve home"><img src="/Godrej-Properties-card.webp" alt="Godrej Properties" /></a><nav class="links"><a href="#overview">Overview</a><a href="#gallery">Gallery</a><a href="#location">Location</a><a href="#homes">Residences</a><a href="#pricing">Price</a></nav><a class="btn" href="#enquire">Enquire now</a></div></header>
 <main>
